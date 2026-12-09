@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ajaj-cv
+    runtime: static
+    buildCommand: echo "Static site"
+    staticPublishPath: .
