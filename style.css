@@ -61,6 +61,12 @@ img { max-width: 100%; display: block; }
 .btn-wa { background: var(--wa); color: #05300f; justify-content: center; }
 .arr { transition: transform .25s var(--ease); }
 .btn:hover .arr { transform: translateX(-4px); }
+html[dir="ltr"] .btn:hover .arr { transform: translateX(4px); }
+.lang-btn {
+  border: 1px solid var(--line-2); background: transparent; color: var(--accent);
+  border-radius: 999px; padding: 8px 14px; font-weight: 700; cursor: pointer; font-family: inherit;
+}
+.lang-btn:hover { background: var(--accent-soft); }
 
 .nav {
   position: fixed; inset: 0 0 auto 0; z-index: 50;
@@ -252,6 +258,7 @@ img { max-width: 100%; display: block; }
   transition: transform .35s var(--ease), opacity .35s;
 }
 .wa-float.show { transform: none; opacity: 1; pointer-events: auto; }
+html[dir="ltr"] .wa-float { left: auto; right: 20px; }
 .wa-float svg { width: 24px; height: 24px; fill: currentColor; }
 .footer {
   display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
