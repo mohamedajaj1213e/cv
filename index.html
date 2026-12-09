@@ -6,37 +6,41 @@
   <title>محمد مصطفى عجاج | مهندس معلوماتية ومختص Flutter</title>
   <meta name="description" content="محمد مصطفى عجاج — مهندس معلوماتية ومختص Flutter. تطوير تطبيقات الموبايل والمواقع والمنصات الرقمية، وحلول تعتمد على الذكاء الاصطناعي.">
   <meta name="author" content="محمد مصطفى عجاج">
-  <meta name="theme-color" content="#100e0c">
+  <meta name="theme-color" content="#0b111c">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="frame" aria-hidden="true"></div>
   <main>
-    <header class="hero fade-up">
-      <p class="kicker"><span class="diamond"></span>سيرة ذاتية<span class="diamond"></span></p>
+    <div class="background-glow" aria-hidden="true"></div>
 
-      <div class="portrait">
-        <img src="photo.jpg" alt="محمد مصطفى عجاج">
+    <section class="profile-section fade-up">
+      <div class="profile-image-wrap animate-float">
+        <div class="profile-image-glow pulse-glow"></div>
+        <img src="photo.jpg" alt="محمد مصطفى عجاج" class="profile-image">
       </div>
 
-      <h1>محمد مصطفى عجاج</h1>
-      <p class="role">مهندس معلوماتية ومختص Flutter</p>
-      <p class="focus">تطوير التطبيقات والمنصات الرقمية</p>
+      <h1 class="profile-name">محمد مصطفى عجاج</h1>
+      <p class="profile-title">مهندس معلوماتية ومختص Flutter</p>
 
-      <p class="bio">
+      <div class="founder-badge">
+        <span class="badge-mark" aria-hidden="true"><i class="fa-solid fa-mobile-screen"></i></span>
+        <span>تطوير التطبيقات والمنصات الرقمية</span>
+      </div>
+
+      <p class="profile-bio">
         مهندس معلوماتية ومختص في تطوير التطبيقات باستخدام إطار عمل Flutter، أمتلك خبرة عملية في تطوير البرامج والمواقع الإلكترونية، وإنشاء وإدارة المشاريع الرقمية وتطوير المنصات المتكاملة. أركز على تقديم حلول تقنية مبتكرة تشمل بناء وتطوير برامج ومواقع تعتمد على تقنيات الذكاء الاصطناعي لتلبية احتياجات الأعمال بكفاءة عالية.
       </p>
-    </header>
+    </section>
 
-    <section id="experience" class="fade-up">
-      <h2 class="section-title"><span>الخبرات</span></h2>
-      <div class="entries">
-        <article class="entry">
+    <section id="experience" class="experience-section fade-up">
+      <h2 class="section-title">الخبرات</h2>
+      <div class="experience-list">
+        <article class="experience-item">
           <h3>مطور تطبيقات Flutter ومهندس برمجيات</h3>
-          <p class="meta">تطوير المشاريع والمنصات الرقمية</p>
+          <p class="muted">تطوير المشاريع والمنصات الرقمية</p>
           <ul class="points">
             <li>تصميم وتطوير تطبيقات الهواتف الذكية متعددة المنصات باستخدام تقنية Flutter بأداء عالٍ وتجربة مستخدم سلسة.</li>
             <li>تطوير البرامج والمواقع الإلكترونية وبناء المنصات الرقمية المتكاملة من التخطيط وحتى الإطلاق.</li>
@@ -45,9 +49,9 @@
           </ul>
         </article>
 
-        <article class="entry">
+        <article class="experience-item">
           <h3>العمل على البرامج المحاسبية</h3>
-          <p class="meta">خبرة لمدة سنة واحدة</p>
+          <p class="muted">خبرة لمدة سنة واحدة</p>
           <ul class="points">
             <li>إدارة وتنظيم العمليات المالية والبيانات اليومية باستخدام الأنظمة والبرامج المحاسبية بدقة وكفاءة.</li>
             <li>فهم متطلبات الأنظمة المحاسبية والإدارية، مما يعزز القدرة على تصميم وتطوير حلول برمجية تخدم قطاع الأعمال.</li>
@@ -56,75 +60,122 @@
       </div>
     </section>
 
-    <section id="education" class="fade-up">
-      <h2 class="section-title"><span>التعليم</span></h2>
-      <div class="entries">
-        <article class="entry compact">
+    <section id="education" class="education-section fade-up">
+      <h2 class="section-title">التعليم</h2>
+      <div class="experience-list">
+        <article class="experience-item">
           <h3>ماجستير في علوم الحاسوب</h3>
-          <p class="meta">الجامعة الافتراضية السورية</p>
+          <p class="muted">الجامعة الافتراضية السورية</p>
           <p class="year">طالب حالياً</p>
         </article>
-        <article class="entry compact">
+        <article class="experience-item">
           <h3>إجازة في الهندسة المعلوماتية</h3>
-          <p class="meta">جامعة الشام الخاصة</p>
+          <p class="muted">جامعة الشام الخاصة</p>
           <p class="year">2026</p>
         </article>
       </div>
     </section>
 
-    <section id="skills" class="fade-up">
-      <h2 class="section-title"><span>المهارات</span></h2>
-      <div class="skills">
-        <article>
-          <h3>تطوير التطبيقات والويب</h3>
-          <p>تطوير تطبيقات الموبايل (Flutter)، تطوير المواقع الإلكترونية والمنصات الرقمية.</p>
+    <section id="skills" class="skills-section fade-up">
+      <h2 class="section-title">المهارات</h2>
+      <div class="skill-list">
+        <article class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+          <div>
+            <h3>تطوير التطبيقات والويب</h3>
+            <p>تطوير تطبيقات الموبايل (Flutter)، تطوير المواقع الإلكترونية والمنصات الرقمية.</p>
+          </div>
         </article>
-        <article>
-          <h3>الذكاء الاصطناعي والحلول</h3>
-          <p>إنشاء وتطوير برامج ومواقع الذكاء الاصطناعي، تصميم وتقديم الحلول التقنية المتكاملة.</p>
+        <article class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+          <div>
+            <h3>الذكاء الاصطناعي والحلول</h3>
+            <p>إنشاء وتطوير برامج ومواقع الذكاء الاصطناعي، تصميم وتقديم الحلول التقنية المتكاملة.</p>
+          </div>
         </article>
-        <article>
-          <h3>الإدارة والأنظمة</h3>
-          <p>إنشاء وإدارة المشاريع الرقمية، والتعامل الاحترافي مع البرامج المحاسبية.</p>
+        <article class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-gears"></i></div>
+          <div>
+            <h3>الإدارة والأنظمة</h3>
+            <p>إنشاء وإدارة المشاريع الرقمية، والتعامل الاحترافي مع البرامج المحاسبية.</p>
+          </div>
         </article>
       </div>
     </section>
 
-    <section id="languages" class="fade-up">
-      <h2 class="section-title"><span>اللغات</span></h2>
-      <div class="languages">
-        <div>
+    <section id="languages" class="languages-section fade-up">
+      <h2 class="section-title">اللغات</h2>
+      <div class="lang-list">
+        <div class="lang-row">
           <span>اللغة العربية</span>
-          <em>اللغة الأم</em>
+          <span class="lang-level">اللغة الأم</span>
         </div>
-        <div>
+        <div class="lang-row">
           <span>اللغة الإنكليزية</span>
-          <em>جيد — استخدام تقني ومهني</em>
+          <span class="lang-level">جيد — استخدام تقني ومهني</span>
         </div>
       </div>
     </section>
 
-    <section class="contact fade-up" dir="ltr">
-      <h2 class="section-title"><span>التواصل</span></h2>
-      <a class="contact-row" href="https://wa.me/963997836973" target="_blank" rel="noopener noreferrer">
-        <span>WhatsApp</span>
-        <strong>+963 997 836 973</strong>
+    <section id="socialLinks" class="social-links" dir="ltr">
+      <a href="https://wa.me/963997836973" class="social-card fade-up" target="_blank" rel="noopener noreferrer">
+        <div class="social-card-inner">
+          <div class="social-card-content">
+            <div class="social-icon"><i class="fa-brands fa-whatsapp icon-whatsapp"></i></div>
+            <div class="social-text">
+              <h2>WhatsApp</h2>
+              <p>+963 997 836 973</p>
+            </div>
+            <span class="social-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
       </a>
-      <a class="contact-row" href="tel:+963997836973">
-        <span>Telephone</span>
-        <strong>0997836973</strong>
+
+      <a href="tel:+963997836973" class="social-card fade-up">
+        <div class="social-card-inner">
+          <div class="social-card-content">
+            <div class="social-icon"><i class="fa-solid fa-phone icon-contact"></i></div>
+            <div class="social-text">
+              <h2>Call / Save Number</h2>
+              <p>0997836973</p>
+            </div>
+            <span class="social-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
       </a>
-      <a class="contact-row" href="mailto:hamodeajaj1002@gmail.com">
-        <span>Email</span>
-        <strong>hamodeajaj1002@gmail.com</strong>
+
+      <a href="mailto:hamodeajaj1002@gmail.com" class="social-card fade-up">
+        <div class="social-card-inner">
+          <div class="social-card-content">
+            <div class="social-icon"><i class="fa-solid fa-envelope icon-email"></i></div>
+            <div class="social-text">
+              <h2>Email</h2>
+              <p>hamodeajaj1002@gmail.com</p>
+            </div>
+            <span class="social-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
       </a>
-      <button type="button" class="print" id="printCv">طباعة السيرة</button>
+
+      <button type="button" class="social-card cv-card fade-up" id="printCv">
+        <div class="social-card-inner">
+          <div class="social-card-content">
+            <div class="social-icon"><i class="fa-solid fa-download icon-cv"></i></div>
+            <div class="social-text">
+              <h2>Print CV</h2>
+              <p></p>
+            </div>
+            <span class="social-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+      </button>
     </section>
 
-    <footer class="fade-up">
+    <footer class="footer fade-up">
       <p>© 2026 محمد مصطفى عجاج</p>
     </footer>
   </main>
+
   <script src="script.js"></script>
 </body>
 </html>
