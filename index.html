@@ -1,130 +1,302 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>محمد مصطفى عجاج | مطور Flutter</title>
-  <meta name="description" content="السيرة الذاتية للمهندس محمد مصطفى عجاج، مهندس معلوماتية ومختص Flutter">
-  <meta name="theme-color" content="#fbfaf6">
+  <title>محمد مصطفى عجاج · مهندس معلوماتية ومختص Flutter</title>
+  <meta name="description" content="محمد مصطفى عجاج — مهندس معلوماتية ومختص Flutter. تطوير تطبيقات الموبايل والمواقع والمنصات، وحلول تعتمد على الذكاء الاصطناعي.">
+  <meta name="theme-color" content="#0a1220">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;700&family=El+Messiri:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script>
-    try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "light"; }
-    catch (e) { document.documentElement.dataset.theme = "light"; }
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=map">
 </head>
 <body>
-  <nav aria-label="أقسام الصفحة">
-    <div class="wrap">
-      <button class="mode" type="button" id="mode">الوضع الليلي</button>
-      <a href="#experience">الخبرات</a>
-      <a href="#skills">المهارات</a>
-      <a href="#education">التعليم</a>
-      <a href="#languages">اللغات</a>
-      <a href="#contact">تواصل معي</a>
-    </div>
-  </nav>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
 
-  <main class="wrap">
-    <header class="hero">
-      <div class="intro">
-        <h1>محمد مصطفى عجاج</h1>
-        <div class="role">مهندس معلوماتية ومختص Flutter</div>
-        <p>أطوّر تطبيقات الموبايل والمواقع والمنصات الرقمية المتكاملة، وأبني حلولاً تعتمد على الذكاء الاصطناعي لتلبية احتياجات الأعمال بكفاءة عالية.</p>
-        <div class="actions">
-          <a class="btn main" href="https://wa.me/963997836973">راسلني على واتساب</a>
-          <button class="btn" type="button" id="printCv">طباعة السيرة الذاتية</button>
+  <header class="nav" id="nav">
+    <a href="#top" class="brand" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark">م<i>ع</i></span>
+      <span class="brand-name">محمد مصطفى عجاج</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">ماذا أقدّم</a>
+      <a href="#work">أعمالي</a>
+      <a href="#experience">الخبرة</a>
+      <a href="#skills">المهارات</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <button type="button" class="btn btn-sm btn-primary nav-cta" id="printTop">طباعة السيرة</button>
+    <button type="button" class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero" data-layer="الواجهة">
+      <svg class="contours" id="contours" aria-hidden="true"></svg>
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow reveal"><span class="dot"></span> متاح للمشاريع</p>
+          <h1 class="reveal">محمد مصطفى <span class="hl">عجاج</span></h1>
+          <p class="role reveal">مهندس معلوماتية · مختص Flutter</p>
+          <p class="lead reveal">أطوّر <b>تطبيقات الموبايل</b> والمواقع والمنصات المتكاملة، وأبني حلولاً تعتمد على <b>الذكاء الاصطناعي</b> لتلبية احتياجات الأعمال بكفاءة عالية.</p>
+          <div class="hero-actions reveal">
+            <a href="#work" class="btn btn-primary">شاهد أعمالي <span class="arr">←</span></a>
+            <a href="#contact" class="btn btn-ghost">تواصل معي</a>
+          </div>
+          <dl class="stats reveal">
+            <div><dt><span class="count" data-to="2">0</span></dt><dd>مجالات عمل</dd></div>
+            <div><dt><span class="count" data-to="2">0</span></dt><dd>شهادتان جامعيتان</dd></div>
+            <div><dt><span class="count" data-to="1">0</span></dt><dd>سنة في الأنظمة المحاسبية</dd></div>
+          </dl>
+        </div>
+        <div class="hero-photo reveal">
+          <div class="photo-frame">
+            <img src="photo.jpg" alt="محمد مصطفى عجاج">
+          </div>
+          <div class="chip chip-a">Flutter</div>
+          <div class="chip chip-b">Dart</div>
+          <div class="chip chip-c">AI</div>
+          <div class="pin" aria-hidden="true"></div>
         </div>
       </div>
-      <div class="phone">
-        <i></i>
-        <img src="photo.jpg" alt="محمد مصطفى عجاج">
-      </div>
-    </header>
+      <a href="#services" class="scroll-hint" aria-label="انزل للأسفل"><span></span></a>
+    </section>
 
-    <section id="experience">
-      <h2>الخبرات</h2>
-      <div class="exp">
-        <article class="card">
-          <h3>مطور تطبيقات Flutter ومهندس برمجيات</h3>
-          <div class="sub">تطوير المشاريع والمنصات الرقمية</div>
-          <ul>
-            <li>تصميم وتطوير تطبيقات الهواتف الذكية متعددة المنصات باستخدام تقنية Flutter بأداء عالٍ وتجربة مستخدم سلسة.</li>
-            <li>تطوير البرامج والمواقع الإلكترونية وبناء المنصات الرقمية المتكاملة من التخطيط وحتى الإطلاق.</li>
-            <li>إنشاء وتطوير برامج ومواقع مدعومة بتقنيات الذكاء الاصطناعي وتقديم حلول تقنية مخصصة.</li>
-            <li>إدارة المشاريع الرقمية والإشراف على مراحل التنفيذ التقني وضمان جودة المخرجات البرمجية.</li>
-          </ul>
-        </article>
-        <article class="card">
-          <h3>العمل على البرامج المحاسبية</h3>
-          <div class="sub">خبرة لمدة سنة واحدة</div>
-          <ul>
-            <li>إدارة وتنظيم العمليات المالية والبيانات اليومية باستخدام الأنظمة والبرامج المحاسبية بدقة وكفاءة.</li>
-            <li>فهم متطلبات الأنظمة المحاسبية والإدارية، مما يعزز القدرة على تصميم وتطوير حلول برمجية تخدم قطاع الأعمال.</li>
-          </ul>
-        </article>
+    <section class="section" id="services" data-layer="ماذا أقدّم">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-num">01</span>
+          <h2>ماذا أقدّم</h2>
+          <p>ثلاثة مجالات أعمل بها، من التطبيق حتى إطلاق المنصة.</p>
+        </div>
+        <div class="services">
+          <article class="service reveal">
+            <div class="s-icon"><svg viewBox="0 0 24 24"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm1 2v14h6V4H9Zm2 15h2v1h-2v-1Z"/></svg></div>
+            <h3>تطبيقات Flutter</h3>
+            <p>تطبيقات هواتف متعددة المنصات بأداء عالٍ وتجربة استخدام سلسة، من التخطيط حتى الإطلاق.</p>
+            <ul><li>موبايل متعدد المنصات</li><li>واجهات سريعة وواضحة</li></ul>
+          </article>
+          <article class="service reveal">
+            <div class="s-icon"><svg viewBox="0 0 24 24"><path d="M12 2 9.5 8.5 3 11l6.5 2.5L12 20l2.5-6.5L21 11l-6.5-2.5L12 2Z"/></svg></div>
+            <h3>الذكاء الاصطناعي</h3>
+            <p>برامج ومواقع مدعومة بتقنيات الذكاء الاصطناعي، وحلول تقنية مخصصة حسب حاجة العمل.</p>
+            <ul><li>حلول مخصصة للأعمال</li><li>مواقع ومنصات ذكية</li></ul>
+          </article>
+          <article class="service reveal">
+            <div class="s-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16v2H4V6Zm0 5h10v2H4v-2Zm0 5h16v2H4v-2Z"/></svg></div>
+            <h3>المنصات والأنظمة</h3>
+            <p>إدارة المشاريع الرقمية من التخطيط حتى الإطلاق، مع فهم عملي للبرامج المحاسبية ومتطلبات الأعمال.</p>
+            <ul><li>منصات رقمية متكاملة</li><li>خبرة سنة في البرامج المحاسبية</li></ul>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="skills">
-      <h2>المهارات</h2>
-      <div class="skills">
-        <article class="card">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
-          <h3>تطوير التطبيقات والويب</h3>
-          <p>تطوير تطبيقات الموبايل (Flutter)، وتطوير المواقع الإلكترونية والمنصات الرقمية.</p>
-        </article>
-        <article class="card">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/></svg>
-          <h3>الذكاء الاصطناعي والحلول</h3>
-          <p>إنشاء وتطوير برامج ومواقع الذكاء الاصطناعي، وتصميم وتقديم الحلول التقنية المتكاملة.</p>
-        </article>
-        <article class="card">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg>
-          <h3>الإدارة والأنظمة</h3>
-          <p>إنشاء وإدارة المشاريع الرقمية، والتعامل الاحترافي مع البرامج المحاسبية.</p>
-        </article>
-      </div>
-    </section>
-
-    <div class="two">
-      <section id="education">
-        <h2>التعليم</h2>
-        <div class="card">
-          <div class="timeline">
-            <div class="step">
-              <div class="when">طالب حالياً</div>
-              <h3>ماجستير في علوم الحاسوب</h3>
-              <div class="sub">الجامعة الافتراضية السورية</div>
+    <section class="section section-alt" id="work" data-layer="أعمالي">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-num">02</span>
+          <h2>أعمالي</h2>
+          <p>ما أبنيه عملياً، حسب نوع العمل.</p>
+        </div>
+        <div class="filters reveal" id="workFilters">
+          <button type="button" class="active" data-f="all">الكل</button>
+          <button type="button" data-f="app">تطبيقات</button>
+          <button type="button" data-f="ai">ذكاء اصطناعي</button>
+          <button type="button" data-f="sys">أنظمة</button>
+        </div>
+        <div class="works">
+          <article class="work reveal" data-cat="app">
+            <div class="work-visual" aria-hidden="true">
+              <svg viewBox="0 0 320 190"><rect x="118" y="28" width="84" height="134" rx="16" fill="none" stroke="#2dd4bf" stroke-width="2"/><rect x="148" y="42" width="24" height="4" rx="2" fill="#2dd4bf"/><path d="M136 78h48M136 96h36M136 114h42" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/></svg>
             </div>
-            <div class="step">
-              <div class="when">2026</div>
-              <h3>إجازة في الهندسة المعلوماتية</h3>
-              <div class="sub">جامعة الشام الخاصة</div>
+            <div class="work-body">
+              <span class="work-cat">تطبيقات</span>
+              <h3>تطبيقات Flutter متعددة المنصات</h3>
+              <p>تصميم وتطوير تطبيقات الهواتف من الفكرة حتى تجربة استخدام سلسة.</p>
+            </div>
+          </article>
+          <article class="work reveal" data-cat="ai">
+            <div class="work-visual" aria-hidden="true">
+              <svg viewBox="0 0 320 190"><circle cx="160" cy="96" r="28" fill="none" stroke="#2dd4bf" stroke-width="2"/><circle cx="90" cy="70" r="10" fill="#7dd3fc"/><circle cx="230" cy="64" r="8" fill="#f5b85b"/><circle cx="214" cy="140" r="12" fill="none" stroke="#2dd4bf" stroke-width="2"/><path d="M118 84 100 74M188 84l34-16M184 112l24 22" stroke="#94a8c2" stroke-width="1.5"/></svg>
+            </div>
+            <div class="work-body">
+              <span class="work-cat">ذكاء اصطناعي</span>
+              <h3>مواقع وحلول مدعومة بالذكاء الاصطناعي</h3>
+              <p>بناء برامج ومواقع تقدّم حلولاً تقنية مخصصة لاحتياج العمل.</p>
+            </div>
+          </article>
+          <article class="work reveal" data-cat="sys">
+            <div class="work-visual" aria-hidden="true">
+              <svg viewBox="0 0 320 190"><rect x="48" y="40" width="224" height="110" rx="14" fill="none" stroke="#2dd4bf" stroke-width="2"/><path d="M70 78h80M70 100h120M70 122h64" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/><circle cx="232" cy="100" r="16" fill="none" stroke="#f5b85b" stroke-width="2"/></svg>
+            </div>
+            <div class="work-body">
+              <span class="work-cat">أنظمة</span>
+              <h3>منصات رقمية وبرامج أعمال</h3>
+              <p>إدارة التنفيذ التقني وجودة المخرجات، مع خلفية عملية في الأنظمة المحاسبية.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience" data-layer="الخبرة">
+      <div class="container narrow">
+        <div class="sec-head reveal">
+          <span class="sec-num">03</span>
+          <h2>الخبرة العملية</h2>
+          <p>المسار المهني باختصار.</p>
+        </div>
+        <ol class="timeline">
+          <li class="t-item current reveal">
+            <div class="t-date">حالياً</div>
+            <div class="t-card">
+              <span class="badge">المجال الأساسي</span>
+              <h3>مطور تطبيقات Flutter ومهندس برمجيات</h3>
+              <p class="t-org">تطوير المشاريع والمنصات الرقمية</p>
+              <ul>
+                <li>تصميم وتطوير تطبيقات الهواتف الذكية متعددة المنصات باستخدام Flutter بأداء عالٍ وتجربة مستخدم سلسة.</li>
+                <li>تطوير البرامج والمواقع الإلكترونية وبناء المنصات الرقمية المتكاملة من التخطيط حتى الإطلاق.</li>
+                <li>إنشاء برامج ومواقع مدعومة بالذكاء الاصطناعي وتقديم حلول تقنية مخصصة.</li>
+                <li>إدارة المشاريع الرقمية والإشراف على التنفيذ وضمان جودة المخرجات البرمجية.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="t-item reveal">
+            <div class="t-date">سنة واحدة</div>
+            <div class="t-card">
+              <h3>العمل على البرامج المحاسبية</h3>
+              <p class="t-org">الأنظمة المالية والإدارية</p>
+              <ul>
+                <li>إدارة وتنظيم العمليات المالية والبيانات اليومية باستخدام الأنظمة والبرامج المحاسبية بدقة وكفاءة.</li>
+                <li>فهم متطلبات الأنظمة المحاسبية والإدارية، لتصميم حلول برمجية تخدم قطاع الأعمال.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills" data-layer="المهارات">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-num">04</span>
+          <h2>المهارات</h2>
+          <p>ما أستخدمه في بناء التطبيقات والمنصات.</p>
+        </div>
+        <div class="skill-groups">
+          <div class="skill-group reveal">
+            <h3><i class="sg-dot" style="--c:#2dd4bf"></i>تطوير التطبيقات والويب</h3>
+            <div class="tags">
+              <span class="tag strong">Flutter</span>
+              <span class="tag strong">تطبيقات الموبايل</span>
+              <span class="tag">المواقع الإلكترونية</span>
+              <span class="tag">المنصات الرقمية</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class="sg-dot" style="--c:#7dd3fc"></i>الذكاء الاصطناعي والحلول</h3>
+            <div class="tags">
+              <span class="tag strong">حلول الذكاء الاصطناعي</span>
+              <span class="tag">برامج ومواقع ذكية</span>
+              <span class="tag">حلول تقنية متكاملة</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class="sg-dot" style="--c:#f5b85b"></i>الإدارة والأنظمة</h3>
+            <div class="tags">
+              <span class="tag strong">إدارة المشاريع الرقمية</span>
+              <span class="tag">البرامج المحاسبية</span>
+              <span class="tag">جودة المخرجات البرمجية</span>
             </div>
           </div>
         </div>
-      </section>
-      <section id="languages">
-        <h2>اللغات</h2>
-        <div class="card">
-          <div class="lang"><b>العربية</b><span>اللغة الأم</span></div>
-          <div class="lang"><b>الإنكليزية</b><span>جيد، استخدام تقني ومهني</span></div>
+        <div class="mini-grid">
+          <div class="mini reveal">
+            <h3>التعليم</h3>
+            <p class="mini-title">ماجستير في علوم الحاسوب</p>
+            <p class="muted">الجامعة الافتراضية السورية · طالب حالياً</p>
+            <p class="mini-title" style="margin-top:14px">إجازة في الهندسة المعلوماتية</p>
+            <p class="muted">جامعة الشام الخاصة · 2026</p>
+          </div>
+          <div class="mini reveal">
+            <h3>اللغات</h3>
+            <div class="lang"><span>العربية</span><span class="muted">اللغة الأم</span></div>
+            <div class="lang"><span>الإنكليزية</span><span class="muted">جيد · استخدام تقني ومهني</span></div>
+          </div>
+          <div class="mini reveal">
+            <h3>طريقة العمل</h3>
+            <p class="small">من التخطيط حتى الإطلاق، مع الإشراف على التنفيذ وضمان جودة المخرجات البرمجية.</p>
+          </div>
         </div>
-      </section>
-    </div>
+      </div>
+    </section>
 
-    <section id="contact" class="contact">
-      <h2>تواصل معي</h2>
-      <div class="links">
-        <a href="https://wa.me/963997836973"><b>واتساب</b><span>+963 997 836 973</span></a>
-        <a href="tel:+963997836973"><b>اتصال هاتفي</b><span>0997836973</span></a>
-        <a href="mailto:hamodeajaj1002@gmail.com"><b>البريد الإلكتروني</b><span>hamodeajaj1002@gmail.com</span></a>
+    <section class="section contact" id="contact" data-layer="تواصل">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-num">05</span>
+          <h2>لنعمل معاً</h2>
+          <p>اكتب رسالتك وأرسلها على واتساب أو بالبريد بضغطة واحدة.</p>
+        </div>
+        <div class="contact-wrap">
+          <form class="msg-form reveal" id="msgForm">
+            <div class="f-label">بخصوص</div>
+            <div class="topics" id="topics">
+              <button type="button" class="active" data-t="تطبيق موبايل">تطبيق موبايل</button>
+              <button type="button" data-t="موقع أو منصة">موقع أو منصة</button>
+              <button type="button" data-t="فرصة عمل">فرصة عمل</button>
+              <button type="button" data-t="استفسار">استفسار</button>
+            </div>
+            <label class="f-label" for="mName">اسمك</label>
+            <input id="mName" name="name" autocomplete="name" placeholder="مثال: أحمد">
+            <label class="f-label" for="mText">رسالتك</label>
+            <textarea id="mText" name="text" rows="4" placeholder="اكتب باختصار ما تحتاجه…"></textarea>
+            <p class="f-err" id="mErr" hidden>اكتب رسالتك أولاً.</p>
+            <div class="send-row">
+              <button type="submit" class="btn btn-wa" data-via="wa">أرسل عبر واتساب</button>
+              <button type="submit" class="btn btn-ghost" data-via="mail">أرسل بالإيميل</button>
+            </div>
+          </form>
+          <div class="contact-side reveal">
+            <div class="cv-box">
+              <h3>السيرة الذاتية</h3>
+              <p>احفظ الصفحة كملف PDF من نافذة الطباعة، أو نزّل ملف السيرة.</p>
+              <div class="cv-btns">
+                <button type="button" class="btn btn-primary btn-sm" id="printCv">طباعة / PDF</button>
+                <a class="btn btn-ghost btn-sm" href="محمد مصطفى عجاج CV.pdf" download>تحميل PDF</a>
+              </div>
+            </div>
+            <a class="direct" href="https://wa.me/963997836973" target="_blank" rel="noopener">
+              <span><b>واتساب</b><small class="ltr">+963 997 836 973</small></span>
+            </a>
+            <a class="direct" href="tel:+963997836973">
+              <span><b>اتصال</b><small class="ltr">0997836973</small></span>
+            </a>
+            <a class="direct" href="mailto:hamodeajaj1002@gmail.com">
+              <span><b>البريد الإلكتروني</b><small class="ltr">hamodeajaj1002@gmail.com</small></span>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
-  <footer>محمد مصطفى عجاج</footer>
-  <script src="script.js"></script>
+
+  <a class="wa-float" id="waFloat" href="https://wa.me/963997836973" target="_blank" rel="noopener" aria-label="راسلني على واتساب">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>
+    <span>راسلني</span>
+  </a>
+
+  <footer class="footer">
+    <span>© 2026 محمد مصطفى عجاج</span>
+    <span class="muted">صُمّم كخريطة: كل قسم طبقة.</span>
+  </footer>
+
+  <div class="statusbar" aria-hidden="true">
+    <span><i>الطبقة</i> <b id="sbLayer">الواجهة</b></span>
+    <span class="sb-coords"><i>الإحداثيات</i> <b class="ltr" id="sbCoords">X 0.0 · Y 0.0</b></span>
+    <span class="sb-hide"><i>المقياس</i> <b class="ltr" id="sbScale">1:25,000</b></span>
+    <span class="sb-hide"><b class="ltr">Local Grid</b></span>
+  </div>
+  <script src="script.js?v=map"></script>
 </body>
 </html>
