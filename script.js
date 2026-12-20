@@ -134,7 +134,9 @@
       msgAbout: "بخصوص",
       msgName: "الاسم",
       langBtn: "EN",
-      langAria: "التبديل إلى الإنكليزية"
+      langAria: "التبديل إلى الإنكليزية",
+      themeDay: "الوضع النهاري",
+      themeNight: "الوضع الليلي"
     },
     en: {
       title: "Muhammad Mustafa Ajaj · Informatics Engineer and Flutter Specialist",
@@ -266,7 +268,9 @@
       msgAbout: "Subject",
       msgName: "Name",
       langBtn: "عربي",
-      langAria: "Switch to Arabic"
+      langAria: "Switch to Arabic",
+      themeDay: "Day mode",
+      themeNight: "Night mode"
     }
   };
 
@@ -317,6 +321,7 @@
     langBtn.setAttribute("aria-label", pack.langAria);
     langBtn.setAttribute("aria-pressed", String(currentLang === "en"));
     refreshLayer();
+    updateThemeBtn();
     try { localStorage.setItem("cv-lang", currentLang); } catch (e) { /* ignore */ }
     const url = new URL(location.href);
     if (currentLang === "en") url.searchParams.set("lang", "en");
@@ -484,6 +489,24 @@
   $("#printCv")?.addEventListener("click", print);
   $("#printTop")?.addEventListener("click", print);
 
+  let theme = document.documentElement.dataset.theme === "light" ? "light" : "dark";
+  function updateThemeBtn() {
+    const btn = $("#themeBtn");
+    if (!btn) return;
+    btn.setAttribute("aria-label", theme === "dark" ? text("themeDay") : text("themeNight"));
+    btn.setAttribute("aria-pressed", String(theme === "light"));
+  }
+  function applyTheme(next) {
+    theme = next === "light" ? "light" : "dark";
+    document.documentElement.dataset.theme = theme;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = theme === "light" ? "#f4f7fb" : "#0a1220";
+    updateThemeBtn();
+    try { localStorage.setItem("cv-theme", theme); } catch (e) { /* ignore */ }
+  }
+
   $("#langBtn").addEventListener("click", () => applyLang(currentLang === "en" ? "ar" : "en"));
+  $("#themeBtn").addEventListener("click", () => applyTheme(theme === "dark" ? "light" : "dark"));
   applyLang(currentLang);
+  applyTheme(theme);
 })();
