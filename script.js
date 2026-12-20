@@ -136,7 +136,16 @@
       langBtn: "EN",
       langAria: "التبديل إلى الإنكليزية",
       themeDay: "الوضع النهاري",
-      themeNight: "الوضع الليلي"
+      themeNight: "الوضع الليلي",
+      shareTitle: "مشاركة السيرة",
+      shareP: "انسخ الرابط أو أرسله. رابط الإنكليزية يفتح الصفحة مباشرة بالإنكليزية.",
+      shareBtn: "مشاركة",
+      copyAr: "نسخ الرابط العربي",
+      copyEn: "نسخ الرابط الإنكليزي",
+      copied: "تم نسخ الرابط",
+      emailShort: "بريد",
+      shareText: "سيرة محمد مصطفى عجاج",
+      contactBar: "تواصل سريع"
     },
     en: {
       title: "Muhammad Mustafa Ajaj · Informatics Engineer and Flutter Specialist",
@@ -270,7 +279,16 @@
       langBtn: "عربي",
       langAria: "Switch to Arabic",
       themeDay: "Day mode",
-      themeNight: "Night mode"
+      themeNight: "Night mode",
+      shareTitle: "Share this CV",
+      shareP: "Copy the link or send it. The English link opens the page in English.",
+      shareBtn: "Share",
+      copyAr: "Copy Arabic link",
+      copyEn: "Copy English link",
+      copied: "Link copied",
+      emailShort: "Email",
+      shareText: "CV of Muhammad Mustafa Ajaj",
+      contactBar: "Quick contact"
     }
   };
 
@@ -509,4 +527,45 @@
   $("#themeBtn").addEventListener("click", () => applyTheme(theme === "dark" ? "light" : "dark"));
   applyLang(currentLang);
   applyTheme(theme);
+
+  const site = "https://ajaj-cv.onrender.com/";
+  const pageUrl = (lang) => lang === "en" ? site + "?lang=en" : site;
+  $("#enUrl").textContent = pageUrl("en");
+
+  const toast = $("#toast");
+  let toastTimer = 0;
+  const showToast = (msg) => {
+    toast.textContent = msg;
+    toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { toast.hidden = true; }, 2200);
+  };
+  const copyLink = async (lang) => {
+    const value = pageUrl(lang);
+    try {
+      await navigator.clipboard.writeText(value);
+    } catch (e) {
+      const box = document.createElement("textarea");
+      box.value = value;
+      document.body.appendChild(box);
+      box.select();
+      document.execCommand("copy");
+      box.remove();
+    }
+    showToast(text("copied"));
+  };
+  $("#copyAr").addEventListener("click", () => copyLink("ar"));
+  $("#copyEn").addEventListener("click", () => copyLink("en"));
+  $("#shareBtn").addEventListener("click", async () => {
+    const url = pageUrl(currentLang);
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: document.title, text: text("shareText"), url });
+        return;
+      } catch (e) {
+        if (e && e.name === "AbortError") return;
+      }
+    }
+    copyLink(currentLang);
+  });
 })();

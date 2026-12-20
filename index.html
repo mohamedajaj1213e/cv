@@ -6,6 +6,21 @@
   <title>محمد مصطفى عجاج · مهندس معلوماتية ومختص Flutter</title>
   <meta name="description" content="محمد مصطفى عجاج — مهندس معلوماتية ومختص Flutter. تطوير تطبيقات الموبايل والمواقع والمنصات، وحلول تعتمد على الذكاء الاصطناعي.">
   <meta name="theme-color" content="#0a1220">
+  <link rel="canonical" href="https://ajaj-cv.onrender.com/">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="محمد مصطفى عجاج">
+  <meta property="og:title" content="محمد مصطفى عجاج · مهندس معلوماتية ومختص Flutter">
+  <meta property="og:description" content="سيرة محمد مصطفى عجاج: تطبيقات Flutter، مواقع ومنصات، وحلول تعتمد على الذكاء الاصطناعي.">
+  <meta property="og:url" content="https://ajaj-cv.onrender.com/">
+  <meta property="og:image" content="https://ajaj-cv.onrender.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ar_SY">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="محمد مصطفى عجاج · مهندس معلوماتية ومختص Flutter">
+  <meta name="twitter:description" content="سيرة محمد مصطفى عجاج: تطبيقات Flutter، مواقع ومنصات، وحلول تعتمد على الذكاء الاصطناعي.">
+  <meta name="twitter:image" content="https://ajaj-cv.onrender.com/og.png">
   <script>
     try {
       var q = new URLSearchParams(location.search).get("lang");
@@ -23,7 +38,7 @@
   <link rel="icon" href="logo.png?v=3" type="image/png">
   <link rel="apple-touch-icon" href="logo.png?v=3">
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=theme2">
+  <link rel="stylesheet" href="style.css?v=share2">
 </head>
 <body>
   <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
@@ -286,6 +301,16 @@
                 <a class="btn btn-ghost btn-sm" href="محمد مصطفى عجاج CV.pdf" download data-i18n="download">تحميل PDF</a>
               </div>
             </div>
+            <div class="share-box">
+              <h3 data-i18n="shareTitle">مشاركة السيرة</h3>
+              <p data-i18n="shareP">انسخ الرابط أو أرسله. رابط الإنكليزية يفتح الصفحة مباشرة بالإنكليزية.</p>
+              <div class="share-btns">
+                <button type="button" class="btn btn-primary btn-sm" id="shareBtn" data-i18n="shareBtn">مشاركة</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="copyAr" data-i18n="copyAr">نسخ الرابط العربي</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="copyEn" data-i18n="copyEn">نسخ الرابط الإنكليزي</button>
+              </div>
+              <p class="share-url ltr" id="enUrl">https://ajaj-cv.onrender.com/?lang=en</p>
+            </div>
             <a class="direct" href="https://wa.me/963997836973" target="_blank" rel="noopener">
               <span><b data-i18n="wa">واتساب</b><small class="ltr">+963 997 836 973</small></span>
             </a>
@@ -300,6 +325,14 @@
       </div>
     </section>
   </main>
+
+  <nav class="contact-bar" data-i18n-aria="contactBar" aria-label="تواصل سريع">
+    <a href="tel:+963997836973" data-i18n="call">اتصال</a>
+    <a href="https://wa.me/963997836973" target="_blank" rel="noopener" data-i18n="wa">واتساب</a>
+    <a href="mailto:hamodeajaj1002@gmail.com" data-i18n="emailShort">بريد</a>
+  </nav>
+
+  <div class="toast" id="toast" hidden role="status"></div>
 
   <a class="wa-float" id="waFloat" href="https://wa.me/963997836973" target="_blank" rel="noopener" data-i18n-aria="waAria" aria-label="راسلني على واتساب">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>
@@ -317,6 +350,6 @@
     <span class="sb-hide"><i data-i18n="sbScale">المقياس</i> <b class="ltr" id="sbScale">1:25,000</b></span>
     <span class="sb-hide"><b class="ltr">Local Grid</b></span>
   </div>
-  <script src="script.js?v=theme"></script>
+  <script src="script.js?v=share"></script>
 </body>
 </html>
